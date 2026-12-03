@@ -1,6 +1,6 @@
 /*
- * Material 3 Expressive UI Kit for Oracle APEX Universal Theme 1.0.0: light and dark mode
- * TechRevX, MIT License - https://github.com/aamirkhanz/apex-material-expressive-ui-kit
+ * Material 3 Expressive UI Kit for Oracle APEX Universal Theme 1.0.1: light and dark mode
+ * Aamir Sohail, MIT License - https://github.com/aamirkhanz/apex-material-expressive-ui-kit
  *
  * The look is in material-expressive.css; this file only switches between light and dark. Without it the kit stays light,
  * or follows a class you set yourself: <html class="me-dark"> for dark.
